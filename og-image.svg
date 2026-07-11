@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0a0a0a"/>
+  <rect x="60" y="60" width="1080" height="510" fill="none" stroke="#262626" stroke-width="1"/>
+  <line x1="80" y1="120" x2="200" y2="120" stroke="#d4a853" stroke-width="3"/>
+  <text x="80" y="200" font-family="sans-serif" font-size="64" font-weight="800" fill="#ffffff">SOEX</text>
+  <text x="80" y="270" font-family="sans-serif" font-size="64" font-weight="800" fill="#d4a853">ENGINEERING</text>
+  <text x="80" y="350" font-family="sans-serif" font-size="24" fill="#a0a0a0">International Engineering &amp; Project Supply</text>
+  <text x="80" y="520" font-family="sans-serif" font-size="16" fill="#555555">Hong Kong SAR</text>
+  <text x="1120" y="520" font-family="sans-serif" font-size="16" fill="#555555" text-anchor="end">soexeng.com</text>
+</svg>

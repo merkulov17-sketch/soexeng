@@ -1,18 +1,1 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://soexeng.com/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://soexeng.com/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://soexeng.com/zh/"/>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://soexeng.com/zh/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://soexeng.com/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://soexeng.com/zh/"/>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-</urlset>
+<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://soexeng.com/</loc></url><url><loc>https://soexeng.com/zh/</loc></url><url><loc>https://soexeng.com/structural-steel</loc></url><url><loc>https://soexeng.com/equipment</loc></url><url><loc>https://soexeng.com/steel-fire-protection</loc><lastmod>2026-11-18</lastmod></url><url><loc>https://soexeng.com/privacy-policy</loc></url><url><loc>https://soexeng.com/documents/SOEX-Company-Profile-EN.pdf</loc></url><url><loc>https://soexeng.com/documents/SOEX-Capability-Statement-EN.pdf</loc></url></urlset>

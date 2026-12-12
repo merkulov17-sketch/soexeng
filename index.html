@@ -18,8 +18,8 @@
 <meta name="twitter:description" content="Engineered equipment, steel structures and marine works for oil & gas, LNG, petrochemical, power, mining and marine infrastructure — one contract, a qualified global manufacturing network.">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#101316">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="canonical" href="https://soexeng.com/"><link rel="alternate" hreflang="en" href="https://soexeng.com/"><link rel="alternate" hreflang="zh-Hans" href="https://soexeng.com/zh/"><link rel="alternate" hreflang="x-default" href="https://soexeng.com/">
-<link rel="alternate" hreflang="en" href="https://soexeng.com/">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -376,9 +376,25 @@
     .radar .wrap{padding:70px 20px}
   }
 
-  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
-  .reveal.in{opacity:1;transform:none}
-  @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+  html.js-reveal .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+  html.js-reveal .reveal.in{opacity:1;transform:none}
+  .partners-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  .partner-card{border:1px solid var(--line);background:var(--panel);padding:clamp(22px,3vw,32px);display:flex;flex-direction:column}
+  .partner-card h3{font-size:22px;margin-bottom:10px}
+  .partner-card .partner-sub{font-size:13.5px;color:var(--ink);margin-bottom:12px}
+  .partner-card p{color:var(--ink-dim);font-size:14px;flex:1}
+  .partner-card .partner-link{margin-top:16px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--steel)}
+  .partner-card .partner-link:hover{color:var(--ochre)}
+  .incoterms-bar{margin-top:24px;border:1px solid var(--line);background:var(--panel);padding:22px 26px;display:grid;grid-template-columns:220px 1fr;gap:24px;align-items:start}
+  .incoterms-bar .it-label{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--steel)}
+  .incoterms-bar .it-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+  .incoterms-bar .it-tag{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;color:var(--ink);border:1px solid var(--line);background:var(--bg);padding:4px 10px}
+  .incoterms-bar p{font-size:13.5px;color:var(--ink-dim);line-height:1.6}
+  .btn-copy-tpl{margin-top:20px;display:inline-flex;align-items:center;gap:8px;background:transparent;border:1px solid var(--line);color:var(--ink);font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;padding:10px 14px;cursor:pointer;transition:all .2s}
+  .btn-copy-tpl:hover{border-color:var(--steel);color:var(--steel)}
+  .copy-status{margin-top:10px;font-size:12.5px;color:var(--steel)}
+  @media(max-width:960px){.partners-grid{grid-template-columns:1fr}.incoterms-bar{grid-template-columns:1fr;gap:12px}}
+  @media(prefers-reduced-motion:reduce){html.js-reveal .reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
   @media(max-width:1040px){
     .position,.about-grid,.cta{grid-template-columns:1fr}
@@ -873,13 +889,35 @@
   <!-- PARTNERS -->
   <section class="sec" id="partners">
     <div class="wrap">
-      <div class="eyebrow" style="margin-bottom:20px"><span data-en>15 — Manufacturing partners & clients</span><span data-zh>15 — 制造合作伙伴与客户</span></div>
-      <p class="lead" style="margin-bottom:30px;color:var(--ink-dim)"><span data-en>Manufacturing relationships supporting industrial equipment and project supply.</span><span data-zh>支持工业设备与项目供货的制造商合作关系。</span></p>
-      <div class="reveal" style="border:1px solid var(--line);background:var(--panel);padding:clamp(24px,4vw,40px)">
-        <div class="eyebrow" style="margin-bottom:16px"><span data-en>Authorized agent</span><span data-zh>授权代理商</span></div>
-        <h3 style="margin-bottom:16px">DHHI</h3>
-        <p style="margin-bottom:14px">Dalian Huarui Heavy Industry Group</p>
-        <p style="color:var(--ink-dim)"><span data-en>SOEX ENGINEERING CO., LIMITED is an authorized agent of DHHI (Dalian Huarui Heavy Industry Group).</span><span data-zh>SOEX ENGINEERING CO., LIMITED 是 DHHI（大连华锐重工集团）的授权代理商。</span></p>
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow" style="margin-bottom:18px"><span data-en>11 — Manufacturing partners &amp; mandates</span><span data-zh>11 — 制造合作伙伴与授权</span></div>
+          <h2 data-en>Authorized manufacturing relationships</h2><h2 data-zh>授权制造合作关系</h2>
+        </div>
+        <p class="lead"><span data-en>Documented manufacturer authorizations supporting industrial equipment, structural steel and fire-protection packages. Copies are provided through supplier qualification channels.</span><span data-zh>支持工业设备、钢结构与防火涂装供货包的书面制造商授权关系。授权文件副本可在供应商资格审核阶段提供。</span></p>
+      </div>
+      <div class="partners-grid reveal">
+        <article class="partner-card">
+          <div class="eyebrow" style="margin-bottom:16px"><span data-en>Authorized agent</span><span data-zh>授权代理商</span></div>
+          <h3>DHHI</h3>
+          <div class="partner-sub">Dalian Huarui Heavy Industry Group</div>
+          <p><span data-en>SOEX ENGINEERING CO., LIMITED is an authorized agent of DHHI (Dalian Huarui Heavy Industry Group) for specified heavy industrial equipment scopes.</span><span data-zh>SOEX ENGINEERING CO., LIMITED 是 DHHI（大连华锐重工集团）在指定重型工业设备范围内的授权代理商。</span></p>
+          <a class="partner-link" href="/equipment"><span data-en>Equipment scope →</span><span data-zh>查看设备供货范围 →</span></a>
+        </article>
+        <article class="partner-card">
+          <div class="eyebrow" style="margin-bottom:16px"><span data-en>Authorization · 28 Oct 2026</span><span data-zh>授权函 · 2026年10月28日</span></div>
+          <h3>Heilongjiang Zhongjie</h3>
+          <div class="partner-sub">Heilongjiang Zhongjie Coated Steel Co., Ltd. · Harbin</div>
+          <p><span data-en>Project-specific authorization appointing SOEX Engineering Hong Kong as engineering integration, procurement and commercial partner for fabrication to approved drawings and inspection plans (4 completed contracts · 4,000 t · RMB 46m).</span><span data-zh>项目专项授权函，任命香港 SOEX Engineering 为工程集成、采购与商务合作伙伴，按批准图纸及检验计划开展制造（已完成 4 项合同 · 4,000 吨 · 人民币 4,600 万元）。</span></p>
+          <a class="partner-link" href="/structural-steel"><span data-en>Structural steel scope →</span><span data-zh>查看钢结构能力 →</span></a>
+        </article>
+        <article class="partner-card">
+          <div class="eyebrow" style="margin-bottom:16px"><span data-en>MAF Rev.2 · 6 Nov 2026</span><span data-zh>授权函 Rev.2 · 2026年11月6日</span></div>
+          <h3>Judong / SINGAL PAINT</h3>
+          <div class="partner-sub"><span data-en>Factory-applied fire protection · QA/QC coordination</span><span data-zh>工厂防火涂装 · QA/QC 协调</span></div>
+          <p><span data-en>Project-specific MAF Rev.2 identifying TPCO Global as prime commercial vendor and SOEX Engineering Hong Kong as technical integration partner and QA/QC coordinator.</span><span data-zh>项目专项授权函 Rev.2，明确 TPCO Global 为主要商务供应商，香港 SOEX Engineering 为技术集成合作伙伴及 QA/QC 协调方。</span></p>
+          <a class="partner-link" href="/steel-fire-protection#manufacturer-mandates"><span data-en>Fire-protection mandate details →</span><span data-zh>查看防火涂装授权详情 →</span></a>
+        </article>
       </div>
     </div>
   </section>
@@ -889,7 +927,7 @@
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <div class="eyebrow" style="margin-bottom:18px"><span data-en>11 — How to engage</span><span data-zh>11 — 合作流程</span></div>
+          <div class="eyebrow" style="margin-bottom:18px"><span data-en>12 — How to engage</span><span data-zh>12 — 合作流程</span></div>
           <h2 data-en>The RFQ process</h2><h2 data-zh>询价流程</h2>
         </div>
         <p class="lead"><span data-en>What happens after you send a specification — a clear, four-step path to a compliant offer.</span><span data-zh>发送规格书之后会发生什么——通往合规报价的清晰四步流程。</span></p>
@@ -900,6 +938,20 @@
         <div class="step"><div class="n">03</div><h3><span data-en>Qualified offer</span><span data-zh>合格报价</span></h3><p><span data-en>A compliant proposal with sourcing route, inspection and documentation scope.</span><span data-zh>提供含寻源路径、检验与文件范围的合规方案。</span></p></div>
         <div class="step"><div class="n">04</div><h3><span data-en>Award & execution</span><span data-zh>授标与执行</span></h3><p><span data-en>On award, we manage manufacturing, inspection, FAT, documentation and delivery.</span><span data-zh>授标后，我们统一管理制造、检验、FAT、文件与交付。</span></p></div>
       </div>
+      <div class="incoterms-bar reveal">
+        <div class="it-label"><span data-en>Typical delivery basis<br>Incoterms® 2020</span><span data-zh>常用贸易术语<br>Incoterms® 2020</span></div>
+        <div>
+          <div class="it-tags">
+            <span class="it-tag">EXW</span>
+            <span class="it-tag">FCA</span>
+            <span class="it-tag">FOB</span>
+            <span class="it-tag">CFR</span>
+            <span class="it-tag">CIF</span>
+            <span class="it-tag">DAP</span>
+          </div>
+          <p><span data-en>Standard commercial options cover factory release (EXW/FCA), port-of-loading handover (FOB), ocean freight to destination port (CFR/CIF) and delivered-at-place sea, rail or multimodal supply (DAP). Final Incoterms® 2020, insurance and customs responsibilities are confirmed per RFQ and contract.</span><span data-zh>常规商务条款涵盖工厂交货（EXW/FCA）、装运港交货（FOB）、目的港海运（CFR/CIF）以及海运、铁路或多式联运目的地交货（DAP）。最终 Incoterms® 2020 条款、保险与清关责任将按具体询价与合同确认。</span></p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -908,7 +960,7 @@
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <div class="eyebrow" style="margin-bottom:18px"><span data-en>12 — For EPC contractors</span><span data-zh>12 — 致 EPC 承包商</span></div>
+          <div class="eyebrow" style="margin-bottom:18px"><span data-en>13 — For EPC contractors</span><span data-zh>13 — 致 EPC 承包商</span></div>
           <h2 data-en>Frequently asked questions</h2><h2 data-zh>常见问题</h2>
         </div>
         <p class="lead"><span data-en>The questions a procurement or package engineer asks before placing a package.</span><span data-zh>采购或供货包工程师在下达供货包前会问的问题。</span></p>
@@ -931,12 +983,24 @@
           <div class="ans"><span data-en>A complete manufacturing record book under revision control — material certificates, welding and NDT records, inspection reports, FAT records and as-built documentation, compiled to the project dossier requirements.</span><span data-zh>提供版本受控的完整制造记录册——材料证书、焊接与 NDT 记录、检验报告、FAT 记录及竣工文件，均依据项目资料要求编制。</span></div>
         </details>
         <details>
+          <summary><span><span data-en>What is included in the vendor pre-qualification package?</span><span data-zh>供应商预资格审核资料包包含哪些文件？</span></span><span class="plus">+</span></summary>
+          <div class="ans"><span data-en>On request during supplier registration, SOEX provides Hong Kong corporate registration details (BRN 77004023), Company Profile and Capability Statement, project-specific manufacturer authorization letters (MAFs), applicable fabricator/OEM quality certificates (such as ISO, ASME, EN 1090 or ISO 3834 for the nominated plant), and a sample ITP and MDR index.</span><span data-zh>在供应商注册阶段，SOEX 可应要求提供香港公司商业登记资料（BRN 77004023）、公司简介与能力声明、项目专项制造商授权函（MAF）、拟选制造厂适用的质量与规范证书（如 ISO、ASME、EN 1090 或 ISO 3834），以及 ITP 与 MDR 目录样本。</span></div>
+        </details>
+        <details>
+          <summary><span><span data-en>How do the linked historical references relate to SOEX Engineering Hong Kong?</span><span data-zh>网站中的历史项目业绩与香港 SOEX Engineering 有何关联？</span></span><span class="plus">+</span></summary>
+          <div class="ans"><span data-en>SOEX ENGINEERING CO., LIMITED was incorporated in Hong Kong on 30 August 2024 (BRN 77004023) and has directly completed four structural steel supply contracts totaling 4,000 t (RMB 46m) plus equipment-supply agency scopes. The four linked historical case studies from soexeng.ru predate the Hong Kong incorporation and reflect prior project track record of SOEX Engineering LLC. Contracting-entity and supporting records are clarified transparently during qualification.</span><span data-zh>SOEX ENGINEERING CO., LIMITED 于 2024 年 8 月 30 日在香港注册成立（BRN 77004023），已直接完成 4 项共计 4,000 吨（人民币 4,600 万元）的钢结构供货合同及设备供应代理项目。引自 soexeng.ru 的四项历史案例早于香港公司成立时间，属于 SOEX Engineering LLC 的既有项目业绩。签约主体及相关证明材料将在资格审核阶段透明说明。</span></div>
+        </details>
+        <details>
+          <summary><span><span data-en>Which Incoterms® 2020 delivery terms do you support?</span><span data-zh>你们支持哪些 Incoterms® 2020 交付条款？</span></span><span class="plus">+</span></summary>
+          <div class="ans"><span data-en>Typical commercial proposals are structured under Incoterms® 2020 — EXW, FCA, FOB, CFR, CIF or DAP — depending on cargo dimensions, destination country and the purchaser’s logistics setup. Export packing, preservation and shipping documents are aligned to the agreed transfer-of-risk point.</span><span data-zh>常规商务报价依据 Incoterms® 2020 执行，支持 EXW、FCA、FOB、CFR、CIF 及 DAP，具体取决于货物尺寸、目的国及买方物流安排。出口包装、防护及装运单据均与约定的风险转移点保持一致。</span></div>
+        </details>
+        <details>
           <summary><span><span data-en>Can you support single large packages and multi-item scopes?</span><span data-zh>能否承接单一大型供货包与多品类范围？</span></span><span class="plus">+</span></summary>
           <div class="ans"><span data-en>Yes. Because we work through a qualified network rather than a single plant, we can carry multi-item scopes — the right manufacturer for each item — under one commercial interface, reducing your vendor count and coordination load.</span><span data-zh>可以。由于我们依托合格供应网络而非单一工厂，可在单一商务界面下承接多品类范围——为每一项匹配合适的制造厂——从而减少您的供应商数量与协调负担。</span></div>
         </details>
         <details>
           <summary><span><span data-en>How do we start?</span><span data-zh>如何开始？</span></span><span class="plus">+</span></summary>
-          <div class="ans"><span data-en>Send your specification through the RFQ form or to info@soexeng.com. Our engineering team reviews the scope and responds with a compliant supply proposal.</span><span data-zh>通过询价表或发送至 info@soexeng.com 提供您的规格书。我们的工程团队将审查范围并以合规供货方案回复。</span></div>
+          <div class="ans"><span data-en>Send your specification through the RFQ form or to projects@soexeng.com. Our engineering team reviews the scope and responds with a compliant supply proposal.</span><span data-zh>通过询价表或发送至 projects@soexeng.com 提供您的规格书。我们的工程团队将审查范围并以合规供货方案回复。</span></div>
         </details>
       </div>
     </div>
@@ -947,7 +1011,7 @@
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <div class="eyebrow" style="margin-bottom:18px"><span data-en>13 — Downloads & documents</span><span data-zh>13 — 下载与文件</span></div>
+          <div class="eyebrow" style="margin-bottom:18px"><span data-en>14 — Downloads & documents</span><span data-zh>14 — 下载与文件</span></div>
           <h2 data-en>Company documents</h2><h2 data-zh>公司文件</h2>
         </div>
         <p class="lead"><span data-en>Company and technical documents for evaluation and vendor registration.</span><span data-zh>用于评估与供应商注册的公司及技术文件。</span></p>
@@ -976,6 +1040,8 @@
             <div class="contact-row"><span class="k"><span data-en>Office</span><span data-zh>办公室</span></span><span class="val">FLAT/ROOM 1802, BEVERLY HOUSE,<br>93–107 LOCKHART ROAD, WAN CHAI, HONG KONG</span></div>
             <div class="contact-row"><span class="k"><span data-en>Company</span><span data-zh>公司</span></span><span class="val"><span data-en>Incorporated 30 August 2024 · Live / Active</span><span data-zh>成立于2024年8月30日 · 存续 / 有效</span></span></div>
           </div>
+          <button type="button" id="copyRfqTemplate" class="btn-copy-tpl"><span data-en>Copy RFQ email template</span><span data-zh>复制询价邮件模板</span></button>
+          <p id="copyRfqStatus" class="copy-status" role="status" aria-live="polite" hidden></p>
         </div>
         <form id="leadForm" aria-label="Request for quotation" action="https://formsubmit.co/info@soexeng.com" method="POST">
           <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
@@ -1055,72 +1121,6 @@
   </div>
 </footer>
 
-<script>
-  const pageCopy={
-    en:{
-      title:'SOEX ENGINEERING CO., LIMITED — Engineering & Procurement for Industrial Projects | Hong Kong',
-      description:'SOEX Engineering Co., Limited (Hong Kong) — an international engineering and procurement integrator delivering engineered equipment, steel structures and marine works for oil & gas, LNG, petrochemical, power, mining and marine infrastructure projects worldwide.'
-    },
-    zh:{
-      title:'SOEX ENGINEERING CO., LIMITED — 重工业项目工程与采购集成商 | 香港',
-      description:'SOEX Engineering Co., Limited（香港）是一家国际工程与采购集成商，为油气、LNG、石化、电力、采矿及海洋基础设施项目交付工程化设备、钢结构与海工产品。'
-    }
-  };
-  function setLang(lang,updateUrl=false){
-    const l=lang==='zh'?'zh':'en';
-    document.body.classList.remove('en','zh');
-    document.body.classList.add(l);
-    document.documentElement.lang=l==='zh'?'zh-Hans':'en';
-    document.title=pageCopy[l].title;
-    document.querySelector('meta[name="description"]').setAttribute('content',pageCopy[l].description);
-    document.querySelectorAll('[data-en-text][data-zh-text]').forEach(el=>{el.textContent=el.dataset[l+'Text']});
-    document.querySelectorAll('[data-en-placeholder][data-zh-placeholder]').forEach(el=>{el.setAttribute('placeholder',el.dataset[l+'Placeholder'])});
-    ['en','zh'].forEach(code=>{
-      const button=document.getElementById('btn-'+code),active=code===l;
-      button.classList.toggle('active',active);
-      button.setAttribute('aria-pressed',String(active));
-    });
-    const languagePath=l==='zh'?'/zh/':'/';
-    document.querySelector('link[rel="canonical"]').setAttribute('href','https://soexeng.com'+languagePath);
-    document.querySelector('meta[property="og:url"]').setAttribute('content','https://soexeng.com'+languagePath);
-    if(updateUrl)history.replaceState(null,'',languagePath+location.search+location.hash);
-  }
-  document.getElementById('btn-en').addEventListener('click',()=>setLang('en',true));
-  document.getElementById('btn-zh').addEventListener('click',()=>setLang('zh',true));
-  setLang(location.pathname.startsWith('/zh')?'zh':'en');
-  const burger=document.getElementById('burger'),menu=document.getElementById('menu');
-  burger.addEventListener('click',()=>{const open=menu.classList.toggle('open');burger.setAttribute('aria-expanded',String(open));});
-  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');burger.setAttribute('aria-expanded','false');}));
-  const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
-  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-  document.getElementById('leadForm').addEventListener('submit',async function(e){
-    e.preventDefault();
-    const form=this,button=form.querySelector('button[type="submit"]');
-    const ok=document.getElementById('formOk'),error=document.getElementById('formError'),progress=document.getElementById('formProgress');
-    if(button.disabled || !form.reportValidity())return;
-    ok.style.display='none';error.hidden=true;
-    const data=Object.fromEntries(new FormData(form));
-    if(data._honey)return;
-    data._replyto=data.email;
-    data._url=window.location.origin+window.location.pathname;
-    button.disabled=true;progress.hidden=false;form.setAttribute('aria-busy','true');
-    const controller=new AbortController();
-    const timeout=setTimeout(()=>controller.abort(),25000);
-    try{
-      const response=await fetch('https://formsubmit.co/ajax/info@soexeng.com',{
-        method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
-        body:JSON.stringify(data),signal:controller.signal
-      });
-      const result=await response.json();
-      if(!response.ok || !(result.success===true || result.success==='true'))throw new Error('Submission rejected');
-      ok.style.display='block';ok.scrollIntoView({behavior:'smooth',block:'nearest'});form.reset();
-    }catch(e){
-      error.textContent=document.body.classList.contains('zh')
-        ? '无法确认提交是否成功。您填写的内容已保留。请直接发送邮件至 info@soexeng.com。'
-        : 'We could not confirm submission. Your details are still here. Please email info@soexeng.com directly.';
-      error.hidden=false;error.scrollIntoView({behavior:'smooth',block:'nearest'});
-    }finally{clearTimeout(timeout);progress.hidden=true;button.disabled=false;form.removeAttribute('aria-busy');}
-  });
-</script>
+<script src="/main.js" defer></script>
 </body>
 </html>

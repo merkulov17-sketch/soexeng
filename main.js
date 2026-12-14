@@ -216,7 +216,8 @@
       error.hidden = true;
       const data = Object.fromEntries(new FormData(form));
       if (data._honey) return;
-      data._replyto = data.email;
+      const isZh = document.body.classList.contains('zh');
+      data.language = isZh ? 'zh' : 'en';
       data._url = window.location.origin + window.location.pathname;
       button.disabled = true;
       progress.hidden = false;
@@ -224,7 +225,7 @@
       const controller = new AbortController();
       const timeout = setTimeout(() => controller.abort(), 25000);
       try {
-        const response = await fetch('https://formsubmit.co/ajax/info@soexeng.com', {
+        const response = await fetch('/api/rfq', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
           body: JSON.stringify(data),
@@ -234,13 +235,17 @@
         if (!response.ok || !(result.success === true || result.success === 'true')) {
           throw new Error('Submission rejected');
         }
+        const refSuffix = result.reference ? ' (' + result.reference + ')' : '';
+        ok.textContent = isZh
+          ? '询价已提交' + refSuffix + '，我们的工程团队将通过电子邮件回复。'
+          : 'RFQ submitted' + refSuffix + '. Our engineering team will respond by email.';
         ok.style.display = 'block';
         ok.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         form.reset();
       } catch {
-        error.textContent = document.body.classList.contains('zh')
-          ? '无法确认提交是否成功。您填写的内容已保留。请直接发送邮件至 info@soexeng.com。'
-          : 'We could not confirm submission. Your details are still here. Please email info@soexeng.com directly.';
+        error.textContent = isZh
+          ? '无法确认提交是否成功。您填写的内容已保留。请直接发送邮件至 projects@soexeng.com。'
+          : 'We could not confirm submission. Your details are still here. Please email projects@soexeng.com directly.';
         error.hidden = false;
         error.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       } finally {

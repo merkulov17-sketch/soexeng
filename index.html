@@ -1043,10 +1043,8 @@
           <button type="button" id="copyRfqTemplate" class="btn-copy-tpl"><span data-en>Copy RFQ email template</span><span data-zh>复制询价邮件模板</span></button>
           <p id="copyRfqStatus" class="copy-status" role="status" aria-live="polite" hidden></p>
         </div>
-        <form id="leadForm" aria-label="Request for quotation" action="https://formsubmit.co/info@soexeng.com" method="POST">
+        <form id="leadForm" aria-label="Request for quotation" action="/api/rfq" method="POST">
           <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
-          <input type="hidden" name="_subject" value="SOEX website — new RFQ">
-          <input type="hidden" name="_template" value="table">
           <div class="frow">
             <div class="field"><label for="rfq-name"><span data-en>Name *</span><span data-zh>姓名 *</span></label><input id="rfq-name" name="name" required maxlength="150" autocomplete="name"></div>
             <div class="field"><label for="rfq-company"><span data-en>Company *</span><span data-zh>公司 *</span></label><input id="rfq-company" name="company" required maxlength="200" autocomplete="organization"></div>
